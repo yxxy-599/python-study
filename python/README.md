@@ -27,7 +27,8 @@ D:\develop\anaconda3\conda_dirs\envs_dirs\python_study\python.exe python/lesson_
 | **练习 1** | `practice_01.py` | 动手练习：变量与数据类型 |
 | **第 2 课** | `lesson_02.py` | 条件判断（if/elif/else）、循环（for/while）|
 | **练习 2** | `practice_02.py` | 动手练习：控制流 |
-| **第 3 课** | `lesson_03.py` | 列表、元组、字典、集合（制作中）|
+| **第 3 课** | `lesson_03.py` | 列表、元组、字典、集合 |
+| **练习 3** | `practice_03.py` | 动手练习：容器类型 |
 | **第 4 课** | `lesson_04.py` | 函数、参数、返回值、作用域（制作中）|
 
 ## 学习建议
